@@ -1,156 +1,1077 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T12:00:00+09:00",
+  "updatedAt": "2026-12-03T06:04:13.621\u002B09:00",
   "songs": [
-    {"title":"あさやけスキップ","artist":"Sample Artist","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":7},
-    {"title":"あさやけドロップ","artist":"見本アーティストA","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":22},
-    {"title":"あさやけのうた","artist":"Sample Artist","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":9},
-    {"title":"あさやけノート","artist":"見本アーティストA","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":20},
-    {"title":"あさやけのメロディ","artist":"見本アーティストA","note":"","proficiency":"canSing","singCount":0},
-    {"title":"あさやけのゆくえ","artist":"Sample Artist","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":11},
-    {"title":"あさやけのワルツ","artist":"Sample Artist","note":"","proficiency":"stillLearning","singCount":10},
-    {"title":"あさやけの向こうがわ","artist":"見本アーティストA","note":"見本のデータです","proficiency":"canSing","singCount":0},
-    {"title":"あさやけの散歩道","artist":"見本アーティストA","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":0},
-    {"title":"あさやけの約束","artist":"Sample Artist","note":"","proficiency":"stillLearning","singCount":8},
-    {"title":"かぜスキップ","artist":"見本ユニットD","note":"","proficiency":"average","singCount":0},
-    {"title":"かぜドロップ","artist":"見本アーティストB","note":"","proficiency":"average","singCount":12},
-    {"title":"かぜのうた","artist":"見本ユニットD","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":0},
-    {"title":"かぜノート","artist":"見本アーティストB","note":"","proficiency":"average","singCount":10},
-    {"title":"かぜのメロディ","artist":"見本アーティストB","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":13},
-    {"title":"かぜのゆくえ","artist":"見本ユニットD","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":0},
-    {"title":"かぜのワルツ","artist":"見本ユニットD","note":"見本のデータです","proficiency":"stillLearning","singCount":0},
-    {"title":"かぜの向こうがわ","artist":"見本アーティストB","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":11},
-    {"title":"かぜの散歩道","artist":"見本アーティストB","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":9},
-    {"title":"かぜの約束","artist":"見本ユニットD","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":21},
-    {"title":"きらめきスキップ","artist":"","note":"見本のデータです","proficiency":"average","singCount":10},
-    {"title":"きらめきドロップ","artist":"見本アーティストC","note":"見本のデータです","proficiency":"stillLearning","singCount":0},
-    {"title":"きらめきのうた","artist":"","note":"","proficiency":"average","singCount":12},
-    {"title":"きらめきノート","artist":"見本アーティストC","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":0},
-    {"title":"きらめきのメロディ","artist":"見本アーティストC","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":3},
-    {"title":"きらめきのゆくえ","artist":"","note":"","proficiency":"average","singCount":14},
-    {"title":"きらめきのワルツ","artist":"","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":13},
-    {"title":"きらめきの向こうがわ","artist":"見本アーティストC","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":1},
-    {"title":"きらめきの散歩道","artist":"見本アーティストC","note":"","proficiency":"canSing","singCount":22},
-    {"title":"きらめきの約束","artist":"","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":11},
-    {"title":"こもれびスキップ","artist":"見本アーティストA","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":0},
-    {"title":"こもれびドロップ","artist":"Sample Artist","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":15},
-    {"title":"こもれびのうた","artist":"見本アーティストA","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":2},
-    {"title":"こもれびノート","artist":"Sample Artist","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":13},
-    {"title":"こもれびのメロディ","artist":"Sample Artist","note":"","proficiency":"canSing","singCount":16},
-    {"title":"こもれびのゆくえ","artist":"見本アーティストA","note":"見本のデータです","proficiency":"average","singCount":4},
-    {"title":"こもれびのワルツ","artist":"見本アーティストA","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":0},
-    {"title":"こもれびの向こうがわ","artist":"Sample Artist","note":"","proficiency":"canSing","singCount":14},
-    {"title":"こもれびの散歩道","artist":"Sample Artist","note":"見本のデータです","proficiency":"canSing","singCount":12},
-    {"title":"こもれびの約束","artist":"見本アーティストA","note":"","proficiency":"canSing","singCount":0},
-    {"title":"さよならスキップ","artist":"見本アーティストB","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":13},
-    {"title":"さよならドロップ","artist":"見本ユニットD","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":5},
-    {"title":"さよならのうた","artist":"見本アーティストB","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":15},
-    {"title":"さよならノート","artist":"見本ユニットD","note":"","proficiency":"stillLearning","singCount":3},
-    {"title":"さよならのゆくえ","artist":"見本アーティストB","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":17},
-    {"title":"さよならのワルツ","artist":"見本アーティストB","note":"","proficiency":"canSing","singCount":16},
-    {"title":"さよならの向こうがわ","artist":"見本ユニットD","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":0},
-    {"title":"さよならの向こうがわまで届くとても長い題名の見本の曲","artist":"とても長い名前の見本アーティストとそのなかまたち","note":"題名や名前が長いときの見え方を確かめるための見本です。備考も長くしてあります","proficiency":"stillLearning","singCount":0},
-    {"title":"さよならの散歩道","artist":"見本ユニットD","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":0},
-    {"title":"さよならの約束","artist":"見本アーティストB","note":"見本のデータです","proficiency":"canSing","singCount":14},
-    {"title":"しずくスキップ","artist":"見本アーティストC","note":"","proficiency":"stillLearning","singCount":0},
-    {"title":"しずくドロップ","artist":"","note":"","proficiency":"stillLearning","singCount":18},
-    {"title":"しずくのうた","artist":"見本アーティストC","note":"","proficiency":"stillLearning","singCount":0},
-    {"title":"しずくノート","artist":"","note":"見本のデータです","proficiency":"stillLearning","singCount":16},
-    {"title":"しずくのメロディ","artist":"","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":19},
-    {"title":"しずくのゆくえ","artist":"見本アーティストC","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":0},
-    {"title":"しずくのワルツ","artist":"見本アーティストC","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":6},
-    {"title":"しずくの向こうがわ","artist":"","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":17},
-    {"title":"しずくの散歩道","artist":"","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":15},
-    {"title":"しずくの約束","artist":"見本アーティストC","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":4},
-    {"title":"そらいろスキップ","artist":"Sample Artist","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":16},
-    {"title":"そらいろドロップ","artist":"見本アーティストA","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":0},
-    {"title":"そらいろのうた","artist":"Sample Artist","note":"見本のデータです","proficiency":"stillLearning","singCount":18},
-    {"title":"そらいろノート","artist":"見本アーティストA","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":0},
-    {"title":"そらいろのメロディ","artist":"見本アーティストA","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":9},
-    {"title":"そらいろのゆくえ","artist":"Sample Artist","note":"","proficiency":"stillLearning","singCount":20},
-    {"title":"そらいろのワルツ","artist":"Sample Artist","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":19},
-    {"title":"そらいろの向こうがわ","artist":"見本アーティストA","note":"","proficiency":"average","singCount":7},
-    {"title":"そらいろの散歩道","artist":"見本アーティストA","note":"","proficiency":"average","singCount":5},
-    {"title":"そらいろの約束","artist":"Sample Artist","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":17},
-    {"title":"たんぽぽスキップ","artist":"見本ユニットD","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":6},
-    {"title":"たんぽぽドロップ","artist":"見本アーティストB","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":21},
-    {"title":"たんぽぽのうた","artist":"見本ユニットD","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":8},
-    {"title":"たんぽぽノート","artist":"見本アーティストB","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":19},
-    {"title":"たんぽぽのメロディ","artist":"見本アーティストB","note":"","proficiency":"average","singCount":22},
-    {"title":"たんぽぽのゆくえ","artist":"見本ユニットD","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":10},
-    {"title":"たんぽぽのワルツ","artist":"見本ユニットD","note":"","proficiency":"average","singCount":0},
-    {"title":"たんぽぽの向こうがわ","artist":"見本アーティストB","note":"見本のデータです","proficiency":"average","singCount":20},
-    {"title":"たんぽぽの散歩道","artist":"見本アーティストB","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":18},
-    {"title":"たんぽぽの約束","artist":"見本ユニットD","note":"","proficiency":"average","singCount":0},
-    {"title":"つきあかりスキップ","artist":"","note":"","proficiency":"stillLearning","singCount":19},
-    {"title":"つきあかりドロップ","artist":"見本アーティストC","note":"","proficiency":"canSing","singCount":11},
-    {"title":"つきあかりのうた","artist":"","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":21},
-    {"title":"つきあかりノート","artist":"見本アーティストC","note":"","proficiency":"canSing","singCount":9},
-    {"title":"つきあかりのメロディ","artist":"見本アーティストC","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":0},
-    {"title":"つきあかりのゆくえ","artist":"","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":0},
-    {"title":"つきあかりのワルツ","artist":"","note":"見本のデータです","proficiency":"average","singCount":22},
-    {"title":"つきあかりの向こうがわ","artist":"見本アーティストC","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":0},
-    {"title":"つきあかりの散歩道","artist":"見本アーティストC","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":0},
-    {"title":"つきあかりの約束","artist":"","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":20},
-    {"title":"なみおとスキップ","artist":"見本ユニットD","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":0},
-    {"title":"なみおとドロップ","artist":"見本アーティストB","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":7},
-    {"title":"なみおとのうた","artist":"見本ユニットD","note":"見本のデータです","proficiency":"average","singCount":0},
-    {"title":"なみおとノート","artist":"見本アーティストB","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":5},
-    {"title":"なみおとのメロディ","artist":"見本アーティストB","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":8},
-    {"title":"なみおとのゆくえ","artist":"見本ユニットD","note":"","proficiency":"average","singCount":0},
-    {"title":"なみおとのワルツ","artist":"見本ユニットD","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":18},
-    {"title":"なみおとの向こうがわ","artist":"見本アーティストB","note":"","proficiency":"canSing","singCount":6},
-    {"title":"なみおとの散歩道","artist":"見本アーティストB","note":"","proficiency":"canSing","singCount":4},
-    {"title":"なみおとの約束","artist":"見本ユニットD","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":16},
-    {"title":"はなびスキップ","artist":"Sample Artist","note":"","proficiency":"canSing","singCount":2},
-    {"title":"はなびドロップ","artist":"見本アーティストA","note":"","proficiency":"average","singCount":17},
-    {"title":"はなびのうた","artist":"Sample Artist","note":"","proficiency":"canSing","singCount":4},
-    {"title":"はなびノート","artist":"見本アーティストA","note":"見本のデータです","proficiency":"average","singCount":15},
-    {"title":"はなびのメロディ","artist":"見本アーティストA","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":0},
-    {"title":"はなびのゆくえ","artist":"Sample Artist","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":6},
-    {"title":"はなびのワルツ","artist":"Sample Artist","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":5},
-    {"title":"はなびの向こうがわ","artist":"見本アーティストA","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":0},
-    {"title":"はなびの散歩道","artist":"見本アーティストA","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":0},
-    {"title":"はなびの約束","artist":"Sample Artist","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":3},
-    {"title":"ひだまりスキップ","artist":"見本アーティストA","note":"見本のデータです","proficiency":"canSing","singCount":0},
-    {"title":"ひだまりドロップ","artist":"Sample Artist","note":"見本のデータです","proficiency":"canSing","singCount":1},
-    {"title":"ひだまりのうた","artist":"見本アーティストA","note":"","proficiency":"canSing","singCount":0},
-    {"title":"ひだまりノート","artist":"Sample Artist","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":22},
-    {"title":"ひだまりのメロディ","artist":"Sample Artist","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":2},
-    {"title":"ひだまりのゆくえ","artist":"見本アーティストA","note":"","proficiency":"canSing","singCount":0},
-    {"title":"ひだまりのワルツ","artist":"見本アーティストA","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":12},
-    {"title":"ひだまりの向こうがわ","artist":"Sample Artist","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":0},
-    {"title":"ひだまりの散歩道","artist":"Sample Artist","note":"","proficiency":"stillLearning","singCount":21},
-    {"title":"ひだまりの約束","artist":"見本アーティストA","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":10},
-    {"title":"ほしぞらスキップ","artist":"","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":5},
-    {"title":"ほしぞらドロップ","artist":"見本アーティストC","note":"アニメ「見本の作品」ED","proficiency":"stillLearning","singCount":0},
-    {"title":"ほしぞらのうた","artist":"","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":7},
-    {"title":"ほしぞらノート","artist":"見本アーティストC","note":"アニメ「見本の作品」OP","proficiency":"stillLearning","singCount":0},
-    {"title":"ほしぞらのメロディ","artist":"見本アーティストC","note":"","proficiency":"canSing","singCount":21},
-    {"title":"ほしぞらのゆくえ","artist":"","note":"アニメ「見本の作品2」挿入歌","proficiency":"average","singCount":9},
-    {"title":"ほしぞらのワルツ","artist":"","note":"","proficiency":"stillLearning","singCount":8},
-    {"title":"ほしぞらの向こうがわ","artist":"見本アーティストC","note":"見本のデータです","proficiency":"canSing","singCount":19},
-    {"title":"ほしぞらの散歩道","artist":"見本アーティストC","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":17},
-    {"title":"ほしぞらの約束","artist":"","note":"","proficiency":"stillLearning","singCount":6},
-    {"title":"みどりスキップ","artist":"見本アーティストB","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":22},
-    {"title":"みどりドロップ","artist":"見本ユニットD","note":"ゲーム「見本のゲーム」主題歌","proficiency":"average","singCount":0},
-    {"title":"みどりのうた","artist":"見本アーティストB","note":"アニメ「見本の作品2」挿入歌","proficiency":"canSing","singCount":1},
-    {"title":"みどりノート","artist":"見本ユニットD","note":"アニメ「見本の作品」ED","proficiency":"average","singCount":0},
-    {"title":"みどりのメロディ","artist":"見本ユニットD","note":"","proficiency":"stillLearning","singCount":15},
-    {"title":"みどりのゆくえ","artist":"見本アーティストB","note":"見本のデータです","proficiency":"canSing","singCount":3},
-    {"title":"みどりのワルツ","artist":"見本アーティストB","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":2},
-    {"title":"みどりの向こうがわ","artist":"見本ユニットD","note":"","proficiency":"stillLearning","singCount":13},
-    {"title":"みどりの散歩道","artist":"見本ユニットD","note":"見本のデータです","proficiency":"stillLearning","singCount":11},
-    {"title":"みどりの約束","artist":"見本アーティストB","note":"","proficiency":"average","singCount":0},
-    {"title":"ゆめスキップ","artist":"見本アーティストC","note":"アニメ「見本の作品」OP","proficiency":"canSing","singCount":12},
-    {"title":"ゆめドロップ","artist":"","note":"アニメ「見本の作品」OP","proficiency":"average","singCount":4},
-    {"title":"ゆめのうた","artist":"見本アーティストC","note":"アニメ「見本の作品」ED","proficiency":"canSing","singCount":14},
-    {"title":"ゆめノート","artist":"","note":"","proficiency":"average","singCount":2},
-    {"title":"ゆめのメロディ","artist":"","note":"見本のデータです","proficiency":"stillLearning","singCount":5},
-    {"title":"ゆめのゆくえ","artist":"見本アーティストC","note":"ゲーム「見本のゲーム」主題歌","proficiency":"canSing","singCount":16},
-    {"title":"ゆめのワルツ","artist":"見本アーティストC","note":"","proficiency":"stillLearning","singCount":0},
-    {"title":"ゆめの向こうがわ","artist":"","note":"アニメ「見本の作品2」挿入歌","proficiency":"stillLearning","singCount":3},
-    {"title":"ゆめの散歩道","artist":"","note":"ゲーム「見本のゲーム」主題歌","proficiency":"stillLearning","singCount":1},
-    {"title":"ゆめの約束","artist":"見本アーティストC","note":"見本のデータです","proficiency":"stillLearning","singCount":0}
+    {
+      "title": "…だけどベイビー！！",
+      "artist": "チエ・カジウラ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Big Brother",
+      "artist": "核P-MODEL",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "BOW AND ARROW",
+      "artist": "米津玄師",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Bunny Girl",
+      "artist": "AKASAKI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Diamonds",
+      "artist": "プリンセスプリンセス",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Driver\u0027s High",
+      "artist": "L\u0027Arc-en-Ciel",
+      "note": "",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "ジョン・レノン/ オノ・ヨーコ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "HOT LIMIT",
+      "artist": "T.M.Revolution",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Hungry Spider",
+      "artist": "槇原敬之",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "INDETERMINATE UNIVERSE",
+      "artist": "ゆうゆ feat. ケムリクサ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "JUST COMMUNICATION",
+      "artist": "TWO-MIX",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "KICK BACK",
+      "artist": "米津玄師",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "LEMON MELON COOKIE",
+      "artist": "TAK",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "LOVEさりげなく",
+      "artist": "太田貴子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "mottö",
+      "artist": "JUDY AND MARY",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "MY FRIENDS",
+      "artist": "Fire Bomber",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "NIPPON",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "only my railgun",
+      "artist": "fripSide",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Over Soul",
+      "artist": "林原めぐみ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Plazma",
+      "artist": "米津玄師",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "promise",
+      "artist": "広瀬香美",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "secret base～君がくれたもの～",
+      "artist": "ZONE",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "SEVENTH MOON",
+      "artist": "Fire Bomber",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "UNDEAD",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "White Love",
+      "artist": "SPEED",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "WHITE REFLECTION",
+      "artist": "TWO-MIX",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "winter fall",
+      "artist": "L\u0027Arc-en-Ciel",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "Wonderful Rush",
+      "artist": "μ\u0060s",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "YELL",
+      "artist": "いきものがかり",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ＺＯＯ～愛をください～",
+      "artist": "蓮井 朱夏／ECHOES",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アイウエ",
+      "artist": "MAISONdes",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アイタリナイ",
+      "artist": "MAISONdes",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アイドル",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アイドルを咲かせ",
+      "artist": "Mitchie M",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アイワナムチュー",
+      "artist": "MAISONdes",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アゲハ蝶",
+      "artist": "ポルノグラフィティ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アジアの純真",
+      "artist": "PUFFY",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "アンインストール",
+      "artist": "石川\u3000智晶",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "イイコと妖狐",
+      "artist": "きくお",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ウインターワンダーランド",
+      "artist": "作詞：蓮健児 作曲：F.バーナード",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "おジャ魔女カーニバル!!",
+      "artist": "MAHO堂",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "オドループ",
+      "artist": "フレデリック",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "オンリーワンダー",
+      "artist": "フレデリック",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "かくれんぼ",
+      "artist": "AliA",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "きゅうくらりん",
+      "artist": "いよわ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "きゅびずむ",
+      "artist": "超てんちゃん",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "くじら12号",
+      "artist": "JUDY AND MARY",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ここでキスして。",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "コネクト",
+      "artist": "ClariS",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+      "artist": "Mr.Children",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "シカ色デイズ",
+      "artist": "シカ部",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "シャッタードール",
+      "artist": "ヒトリエ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "シル・ヴ・プレジデント",
+      "artist": "P丸様。",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ジングルベル",
+      "artist": "童謡",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "スーパーウルトラハイパーミラクルロマンチック",
+      "artist": "敷島魅零（CV：井口裕香）・処女まもり（CV：井澤美香子）",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "そばかす",
+      "artist": "JUDY AND MARY",
+      "note": "るろうに剣心OP",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "それは僕たちの奇跡",
+      "artist": "μ\u0060s",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ソワカの声",
+      "artist": "きくお",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ダダダダ天使",
+      "artist": "ナナヲアカリ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ちゅ、多様性。",
+      "artist": "ano",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "チョコレイト・ディスコ",
+      "artist": "Perfume",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "てせうす",
+      "artist": "\uE899髥莏",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "デリケートに好きして",
+      "artist": "太田貴子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ときめき★メテオストライク",
+      "artist": "水無瀬ミナミ(CV.田村ゆかり)",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "トウキョウ・シャンディ・ランデヴ",
+      "artist": "MAISONdes",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "はいからさんが通る",
+      "artist": "南野陽子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "パイパイ仮面でどうかしらん？",
+      "artist": "宝鐘マリン",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ハッピーシンセサイザ",
+      "artist": "Easy Pop feat.巡音ルカ,GUMI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "バラライカ",
+      "artist": "月島きらり",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ハルジオン",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ひこうき雲",
+      "artist": "荒井由実",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ひゅるりらぱっぱ",
+      "artist": "tuki.",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ヒーロー HOLDING OUT FOR A HERO",
+      "artist": "麻倉未稀",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ビビっとラブ",
+      "artist": "CHiCO with HoneyWorks meets まふまふ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ふたりの愛ランド",
+      "artist": "石川優子とチャゲ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ファンサ",
+      "artist": "mona (CV:夏川椎菜)",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "プラチナ",
+      "artist": "坂本真綾",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "フリージア",
+      "artist": "Uru",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ブルーバード",
+      "artist": "いきものがかり",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "プレゼント",
+      "artist": "JITTERIN\u0027JINN",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "フレンズ",
+      "artist": "レベッカ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "みずいろの雨",
+      "artist": "八神純子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "メルト CPK! Remix",
+      "artist": "ryo (supercell)",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "メンタルチェンソー",
+      "artist": "P丸様。",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ゆずれない願い",
+      "artist": "田村直美",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ライオン",
+      "artist": "May\u0027n/中島愛",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "リライト",
+      "artist": "ASIAN KUNG-FU GENERATION",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ロックオン",
+      "artist": "MAISONdes",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ロマンスの神様",
+      "artist": "広瀬香美",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "阿修羅ちゃん",
+      "artist": "Ado",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "茜さす帰路照らされど…",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "悪魔の子",
+      "artist": "ヒグチアイ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "一世風靡",
+      "artist": "花譜×星街すいせい",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "永遠の不在証明",
+      "artist": "東京事変",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "可愛くてごめん",
+      "artist": "HoneyWorks",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "夏の日の1993",
+      "artist": "class",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "夏祭り",
+      "artist": "Whiteberry",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "夏色",
+      "artist": "ゆず",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "回る空うさぎ",
+      "artist": "Orangestar",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "回レ! 雪月花",
+      "artist": "歌組雪月花",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "怪物",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "奇跡の海",
+      "artist": "坂本真綾",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "強風オールバック",
+      "artist": "Yukopi",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "鏡面の波",
+      "artist": "YURiKA",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "銀河系まで飛んで行け！",
+      "artist": "キャンディーズ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "空",
+      "artist": "大黒 摩季",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "君たちキウイ・パパイア・マンゴーだね",
+      "artist": "中原めいこ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "君のこころは輝いてるかい",
+      "artist": "Aqours",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "月のワルツ",
+      "artist": "諌山 実生",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "光と影を抱きしめたまま",
+      "artist": "田村直美",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "今すぐKiss Me",
+      "artist": "LINDBERG",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "魂のルフラン",
+      "artist": "高橋洋子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "残響散歌",
+      "artist": "Aimer",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "私がオバさんになっても",
+      "artist": "森高千里",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "私は最強",
+      "artist": "Ado",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "時をかける少女",
+      "artist": "原田知世",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "祝福",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "春～Spring～",
+      "artist": "Hysteric Blue",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "少女レイ",
+      "artist": "みきとP",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "少年よ我に帰れ",
+      "artist": "やくしまるえつこ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "色彩電気",
+      "artist": "ムシぴ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "真夜中は純潔",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "人マニア",
+      "artist": "原口沙輔",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "人生は夢だらけ",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "推推推推推推推金金金金金金金",
+      "artist": "きくお",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "水の星へ愛をこめて",
+      "artist": "森口博子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "世界でいちばん熱い夏",
+      "artist": "プリンセス プリンセス",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "星空のディスタンス",
+      "artist": "THE ALFEE",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "聖少女領域",
+      "artist": "ALI PROJECT",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "青春コンプレックス",
+      "artist": "結束バンド",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "赤鼻のトナカイ",
+      "artist": "クリスマスソング",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "絶対運命黙示録・完全版",
+      "artist": "J.A.シーザー",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "卒業",
+      "artist": "渡辺美里",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "太陽系デスコ",
+      "artist": "ナユタン星人",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "天使のウィンク",
+      "artist": "松田聖子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "突撃ラブハート",
+      "artist": "Fire Bomber",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "倍倍FIGHT!",
+      "artist": "CANDY TUNE",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "彼方",
+      "artist": "FictionJunction",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "不協和音",
+      "artist": "欅坂46",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "風のアンセム",
+      "artist": "Eve feat. suis from ヨルシカ",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "粉雪",
+      "artist": "レミオロメン",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "本能",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "未来のミュージアム",
+      "artist": "Perfume",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "夢のまにまに",
+      "artist": "椎名もた",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "夜に駆ける",
+      "artist": "YOASOBI",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "裸足の季節",
+      "artist": "松田聖子",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "旅立ちの日に",
+      "artist": "小嶋登",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "淋しい熱帯魚",
+      "artist": "Wink",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "輪舞-revolution-",
+      "artist": "奥井雅美",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "恋人がサンタクロース",
+      "artist": "松任谷由実",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "檄！帝国華撃団",
+      "artist": "横山智佐",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "鏗鏘",
+      "artist": "\uE899髥莏",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    }
   ]
 }
