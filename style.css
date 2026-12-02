@@ -1,0 +1,468 @@
+:root {
+    /* 薄い緑をベースに、深めの緑で締めて、オレンジを押してほしい所の差し色にする */
+    --color-background: #f2fbef;
+    --color-surface: #ffffff;
+    --color-stripe: #f1faee;
+    --color-green-pale: #e6f7e1;
+    --color-green: #a8e6a1;
+    --color-green-deep: #2f8068;
+    --color-text: #24423a;
+    --color-text-soft: #55736a;
+    --color-line: #c3e6bd;
+    --color-orange: #f6a45c;
+    --color-orange-strong: #ef8d3a;
+    --color-orange-text: #3d2408;
+    --color-blue: #cfe1fa;
+    --color-blue-text: #23426f;
+    --color-error: #b3401f;
+
+    --radius: 12px;
+    --page-width: 1200px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    line-height: 1.5;
+}
+
+.site-header {
+    padding: 14px 16px 10px;
+    background: linear-gradient(180deg, var(--color-green) 0%, var(--color-green-pale) 100%);
+    border-bottom: 2px solid var(--color-line);
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: var(--color-green-deep);
+    font-size: 1.5rem;
+    letter-spacing: 0.04em;
+}
+
+.summary {
+    margin: 2px 0 0;
+    color: var(--color-text-soft);
+    font-size: 0.9rem;
+}
+
+main {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 12px 16px 40px;
+}
+
+.load-message {
+    margin: 0 0 12px;
+    padding: 10px 14px;
+    background: #fff4ea;
+    border: 1px solid var(--color-orange);
+    border-radius: var(--radius);
+    color: var(--color-error);
+}
+
+.panel {
+    margin-bottom: 12px;
+    padding: 12px 16px 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+}
+
+.panel h2 {
+    margin: 0 0 10px;
+    padding-left: 10px;
+    border-left: 6px solid var(--color-green);
+    color: var(--color-green-deep);
+    font-size: 1.1rem;
+}
+
+/* ルーレット（たたんである） */
+
+.roulette {
+    padding-bottom: 12px;
+}
+
+.roulette summary {
+    cursor: pointer;
+    color: var(--color-green-deep);
+}
+
+.roulette summary h2 {
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.roulette[open] summary {
+    margin-bottom: 12px;
+}
+
+.conditions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 12px 24px;
+}
+
+.condition-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.condition-group legend {
+    padding: 0;
+    margin-bottom: 2px;
+    color: var(--color-text-soft);
+    font-size: 0.85rem;
+}
+
+.check {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.check input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-green-deep);
+}
+
+.count-condition {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.count-condition input {
+    width: 72px;
+    padding: 6px 8px;
+    border: 1px solid var(--color-line);
+    border-radius: 8px;
+    color: inherit;
+    font: inherit;
+}
+
+.count-condition input:disabled {
+    background: var(--color-green-pale);
+}
+
+.spin-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    margin-top: 14px;
+}
+
+.spin-button {
+    padding: 10px 36px;
+    background: var(--color-orange);
+    border: 0;
+    border-radius: 999px;
+    color: var(--color-orange-text);
+    font: inherit;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.spin-button:hover:not(:disabled) {
+    background: var(--color-orange-strong);
+}
+
+.spin-button:disabled {
+    background: #e3e8e1;
+    color: #8a968f;
+    cursor: not-allowed;
+}
+
+.candidate-count {
+    margin: 0;
+    color: var(--color-text-soft);
+}
+
+.candidate-count.is-error {
+    color: var(--color-error);
+}
+
+.roulette-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 140px;
+    margin-top: 14px;
+    padding: 14px;
+    background: var(--color-green-pale);
+    border: 2px dashed var(--color-line);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.roulette-result.is-decided {
+    background: #fff8ef;
+    border: 3px solid var(--color-orange);
+}
+
+.roulette-result.is-spinning .result-title {
+    color: var(--color-text-soft);
+}
+
+.result-placeholder {
+    margin: 0;
+    color: var(--color-text-soft);
+}
+
+.result-song p {
+    margin: 0;
+}
+
+.result-title {
+    color: var(--color-green-deep);
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.result-artist {
+    margin-top: 4px;
+    font-size: 1.05rem;
+}
+
+.result-note {
+    color: var(--color-text-soft);
+    font-size: 0.95rem;
+}
+
+.result-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+/* 一覧（グリッド）。行を詰めて、1画面にたくさんの曲が入るようにする */
+
+.search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin-bottom: 10px;
+}
+
+#search {
+    flex: 1 1 280px;
+    padding: 7px 14px;
+    border: 2px solid var(--color-line);
+    border-radius: 999px;
+    color: inherit;
+    font: inherit;
+}
+
+#search:focus,
+.count-condition input:focus {
+    border-color: var(--color-green-deep);
+    outline: none;
+}
+
+.list-count {
+    margin: 0;
+    color: var(--color-text-soft);
+}
+
+/* 見出しを貼り付けるため、線はセルごとに引く（線をまとめる指定だと、貼り付けた見出しの線が消える） */
+.songs {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-top: 1px solid var(--color-line);
+    border-left: 1px solid var(--color-line);
+    font-size: 0.92rem;
+}
+
+.songs th,
+.songs td {
+    border-right: 1px solid var(--color-line);
+    border-bottom: 1px solid var(--color-line);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 下へスクロールしても、見出しの行は上に残す */
+.songs th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 0;
+    background: var(--color-green-pale);
+    text-align: left;
+}
+
+.sort-button {
+    width: 100%;
+    padding: 6px 10px;
+    background: none;
+    border: 0;
+    color: var(--color-green-deep);
+    font: inherit;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.sort-button:hover {
+    background: var(--color-green);
+}
+
+.songs th[aria-sort="ascending"] .sort-button::after {
+    content: " ▲";
+}
+
+.songs th[aria-sort="descending"] .sort-button::after {
+    content: " ▼";
+}
+
+.songs td {
+    padding: 5px 10px;
+    background: var(--color-surface);
+}
+
+.songs tbody tr:nth-child(even) td {
+    background: var(--color-stripe);
+}
+
+.songs tbody tr:hover td {
+    background: var(--color-green-pale);
+}
+
+/* 押した行だけ折り返して、省略されていた文字を全部出す */
+.songs tbody tr {
+    cursor: pointer;
+}
+
+.songs tr.is-expanded td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+.songs .column-title {
+    width: 32%;
+}
+
+.songs td.column-title {
+    font-weight: 700;
+}
+
+.songs .column-artist {
+    width: 22%;
+}
+
+.songs .column-proficiency {
+    width: 96px;
+}
+
+.songs .column-count {
+    width: 76px;
+}
+
+.songs td.column-count,
+.songs th.column-count .sort-button {
+    text-align: right;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0 10px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.badge[data-proficiency="canSing"] {
+    background: var(--color-green-deep);
+    color: #ffffff;
+}
+
+.badge[data-proficiency="average"] {
+    background: var(--color-blue);
+    color: var(--color-blue-text);
+}
+
+.badge[data-proficiency="stillLearning"] {
+    background: #e9ede6;
+    color: var(--color-text-soft);
+}
+
+.empty-message {
+    margin: 16px 0 0;
+    color: var(--color-text-soft);
+    text-align: center;
+}
+
+/* 幅の狭い画面でも同じ表のまま出す。入りきらない分は枠の中で縦横にスクロールし、曲名の列は左に残す */
+@media (max-width: 720px) {
+    .site-header h1 {
+        font-size: 1.3rem;
+    }
+
+    main {
+        padding: 10px 8px 32px;
+    }
+
+    .panel {
+        padding: 10px 10px 12px;
+    }
+
+    .table-scroll {
+        max-height: 75vh;
+        overflow: auto;
+        border-bottom: 1px solid var(--color-line);
+    }
+
+    .songs {
+        width: 760px;
+        font-size: 0.88rem;
+    }
+
+    .songs .column-title {
+        position: sticky;
+        left: 0;
+        width: 200px;
+    }
+
+    .songs td.column-title {
+        z-index: 1;
+    }
+
+    .songs th.column-title {
+        z-index: 3;
+    }
+
+    .songs .column-artist {
+        width: 160px;
+    }
+
+    .result-title {
+        font-size: 1.35rem;
+    }
+}

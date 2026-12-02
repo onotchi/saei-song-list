@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>沙影の歌枠リスト</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>沙影の歌枠リスト</h1>
+        <p class="summary" id="summary">読み込み中…</p>
+    </header>
+
+    <main>
+        <p class="load-message" id="load-message" role="status" hidden></p>
+
+        <!-- ページを開いたらすぐ一覧が見えるよう、ルーレットは最初はたたんでおく -->
+        <details class="panel roulette">
+            <summary><h2>ルーレット</h2></summary>
+            <form id="roulette-form" novalidate>
+                <div class="conditions">
+                    <label class="check">
+                        <input type="checkbox" id="condition-never">
+                        <span>まだ歌ったことのない曲だけ</span>
+                    </label>
+
+                    <fieldset class="condition-group">
+                        <legend>習熟度（選ばなければすべて）</legend>
+                        <label class="check">
+                            <input type="checkbox" name="proficiency" value="canSing">
+                            <span>歌える</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="proficiency" value="average">
+                            <span>ふつう</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="proficiency" value="stillLearning">
+                            <span>まだまだ</span>
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="condition-group">
+                        <legend>歌った回数（空ならすべて）</legend>
+                        <label class="count-condition">
+                            <input type="number" id="condition-min" min="0" step="1" inputmode="numeric">
+                            <span>回以上</span>
+                        </label>
+                        <label class="count-condition">
+                            <input type="number" id="condition-max" min="0" step="1" inputmode="numeric">
+                            <span>回以下</span>
+                        </label>
+                    </fieldset>
+                </div>
+
+                <div class="spin-row">
+                    <button type="submit" class="spin-button" id="spin-button" disabled>回す</button>
+                    <p class="candidate-count" id="candidate-count" role="status"></p>
+                </div>
+            </form>
+
+            <div class="roulette-result" id="roulette-result" aria-live="polite">
+                <p class="result-placeholder" id="result-placeholder">条件を選んで「回す」を押してください。</p>
+                <div class="result-song" id="result-song" hidden>
+                    <p class="result-title" id="result-title"></p>
+                    <p class="result-artist" id="result-artist"></p>
+                    <p class="result-note" id="result-note"></p>
+                    <p class="result-meta">
+                        <span class="badge" id="result-proficiency"></span>
+                        <span id="result-count"></span>
+                    </p>
+                </div>
+            </div>
+        </details>
+
+        <section class="panel" aria-labelledby="list-heading">
+            <h2 id="list-heading">曲の一覧</h2>
+            <div class="search-row">
+                <input type="search" id="search" placeholder="曲名・アーティスト名・備考を検索" aria-label="曲名・アーティスト名・備考を検索" autocomplete="off">
+                <p class="list-count" id="list-count" role="status"></p>
+            </div>
+
+            <!-- 幅の狭い画面では、この枠の中で表を縦横にスクロールする -->
+            <div class="table-scroll">
+                <table class="songs">
+                    <thead>
+                        <tr>
+                            <th scope="col" class="column-title" data-key="title" aria-sort="none"><button type="button" class="sort-button">曲名</button></th>
+                            <th scope="col" class="column-artist" data-key="artist" aria-sort="none"><button type="button" class="sort-button">アーティスト</button></th>
+                            <th scope="col" class="column-note" data-key="note" aria-sort="none"><button type="button" class="sort-button">備考</button></th>
+                            <th scope="col" class="column-proficiency" data-key="proficiency" aria-sort="none"><button type="button" class="sort-button">習熟度</button></th>
+                            <th scope="col" class="column-count" data-key="singCount" aria-sort="none"><button type="button" class="sort-button" title="歌った回数">回数</button></th>
+                        </tr>
+                    </thead>
+                    <tbody id="song-rows"></tbody>
+                </table>
+            </div>
+            <p class="empty-message" id="empty-message" hidden></p>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+</html>
