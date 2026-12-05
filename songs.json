@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:28:02.531\u002B09:00",
+  "updatedAt": "2026-12-06T06:04:53.194\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -55,7 +55,7 @@
       "title": "HOT LIMIT",
       "artist": "T.M.Revolution",
       "note": "「三ツ矢サイダー」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -181,7 +181,7 @@
       "title": "WHITE REFLECTION",
       "artist": "TWO-MIX",
       "note": "アニメ「新機動戦記ガンダムW Endless Waltz」ED",
-      "proficiency": "canSing",
+      "proficiency": "training",
       "singCount": 0
     },
     {
@@ -335,7 +335,7 @@
       "title": "ここでキスして。",
       "artist": "椎名林檎",
       "note": "番組「ダウンタウンDX」ED",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -349,7 +349,7 @@
       "title": "シーソーゲーム 〜勇敢な恋の歌〜",
       "artist": "Mr.Children",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -454,7 +454,7 @@
       "title": "トウキョウ・シャンディ・ランデヴ",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」ED",
-      "proficiency": "canSing",
+      "proficiency": "training",
       "singCount": 0
     },
     {
@@ -1028,7 +1028,7 @@
       "title": "夜に駆ける",
       "artist": "YOASOBI",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
