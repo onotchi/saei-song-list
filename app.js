@@ -360,8 +360,7 @@ function spin() {
     }
 
     const winner = pickRandom(candidates);
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (candidates.length === 1 || prefersReducedMotion) {
+    if (candidates.length === 1) {
         showResult(winner, true);
         return;
     }
