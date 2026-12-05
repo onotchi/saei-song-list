@@ -28,6 +28,10 @@ const COLUMNS = {
     singCount: { isText: false, startsDescending: true, value: (song) => song.singCount },
 };
 
+// カタカナ（ァ〜ヶ、ヽヾ）と、同じ並びのひらがなとの文字コードの差
+const KATAKANA_PATTERN = /[ァ-ヶヽヾ]/g;
+const KATAKANA_TO_HIRAGANA_OFFSET = 0x60;
+
 const TEXT_COLLATOR = new Intl.Collator("ja", { sensitivity: "base", numeric: true });
 const DATE_FORMAT = new Intl.DateTimeFormat("ja-JP", { dateStyle: "medium", timeStyle: "short" });
 
@@ -96,10 +100,18 @@ function parseData(data) {
             note: song.note,
             proficiency: song.proficiency,
             singCount: song.singCount,
-            searchText: `${song.title}\n${song.artist}\n${song.note}`.toLowerCase(),
+            searchText: normalizeForSearch(`${song.title}\n${song.artist}\n${song.note}`),
         };
     });
     return { updatedAt: data.updatedAt, songs };
+}
+
+// 検索で打ちやすいよう、全角と半角・大文字と小文字・ひらがなとカタカナの違いをなくした文字にする
+function normalizeForSearch(text) {
+    return text
+        .normalize("NFKC")
+        .toLowerCase()
+        .replace(KATAKANA_PATTERN, (character) => String.fromCharCode(character.charCodeAt(0) - KATAKANA_TO_HIRAGANA_OFFSET));
 }
 
 async function fetchData() {
@@ -149,7 +161,7 @@ function renderSummary() {
 // ---- 一覧 ----
 
 function getVisibleSongs() {
-    const query = elements.search.value.trim().toLowerCase();
+    const query = normalizeForSearch(elements.search.value.trim());
     const matched = query === "" ? state.songs : state.songs.filter((song) => song.searchText.includes(query));
     if (state.sortKey === null) {
         return matched;
