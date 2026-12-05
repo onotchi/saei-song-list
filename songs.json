@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:26:46.864\u002B09:00",
+  "updatedAt": "2026-12-06T05:03:27.859\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -167,7 +167,7 @@
       "title": "UNDEAD",
       "artist": "YOASOBI",
       "note": "アニメ「〈物語〉シリーズ オフ＆モンスターシーズン」主題歌",
-      "proficiency": "average",
+      "proficiency": "training",
       "singCount": 0
     },
     {
@@ -391,7 +391,7 @@
       "title": "そばかす",
       "artist": "JUDY AND MARY",
       "note": "アニメ「るろうに剣心」OP",
-      "proficiency": "average",
+      "proficiency": "canSing",
       "singCount": 0
     },
     {
@@ -538,7 +538,7 @@
       "title": "プラチナ",
       "artist": "坂本真綾",
       "note": "アニメ「カードキャプターさくら」OP",
-      "proficiency": "average",
+      "proficiency": "training",
       "singCount": 1
     },
     {
