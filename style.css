@@ -413,6 +413,11 @@ main {
     color: var(--color-text-soft);
 }
 
+.badge[data-proficiency="training"] {
+    background: var(--color-orange);
+    color: var(--color-orange-text);
+}
+
 .empty-message {
     margin: 16px 0 0;
     color: var(--color-text-soft);

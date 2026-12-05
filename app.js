@@ -14,9 +14,10 @@ const SPIN_DELAY_GROWTH = 1.15;
 
 // 習熟度の決まった文字と、画面に出す名前・並べ替えの順（大きいほど歌える）
 const PROFICIENCIES = {
-    canSing: { label: "歌えそう", rank: 2 },
-    average: { label: "いまいち", rank: 1 },
-    stillLearning: { label: "まだまだ", rank: 0 },
+    canSing: { label: "歌えそう", rank: 3 },
+    average: { label: "いまいち", rank: 2 },
+    stillLearning: { label: "まだまだ", rank: 1 },
+    training: { label: "特訓中", rank: 0 },
 };
 
 // 並べ替えのできる列。startsDescending の列は、最初に押したときに大きい順（歌えそうな順・回数の多い順）になる
