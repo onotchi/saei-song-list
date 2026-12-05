@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:03:27.859\u002B09:00",
+  "updatedAt": "2026-12-06T05:28:02.531\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -454,6 +454,13 @@
       "title": "トウキョウ・シャンディ・ランデヴ",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」ED",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
+      "title": "ネトゲ廃人シュプレヒコール",
+      "artist": "さつき が てんこもり",
+      "note": "",
       "proficiency": "canSing",
       "singCount": 0
     },
