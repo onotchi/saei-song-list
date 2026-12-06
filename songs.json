@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:52:21.120\u002B09:00",
+  "updatedAt": "2026-12-06T18:17:34.238\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -20,8 +20,8 @@
       "title": "BOW AND ARROW",
       "artist": "米津玄師",
       "note": "アニメ「メダリスト」OP",
-      "proficiency": "canSing",
-      "singCount": 0
+      "proficiency": "training",
+      "singCount": 1
     },
     {
       "title": "Bunny Girl",
@@ -168,7 +168,7 @@
       "artist": "YOASOBI",
       "note": "アニメ「〈物語〉シリーズ オフ＆モンスターシーズン」主題歌",
       "proficiency": "training",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "White Love",
@@ -217,7 +217,7 @@
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」OP",
       "proficiency": "training",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "アイタリナイ",
@@ -315,7 +315,7 @@
       "artist": "いよわ",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "きゅびずむ",
@@ -343,7 +343,7 @@
       "artist": "ClariS",
       "note": "アニメ「魔法少女まどか☆マギカ」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "シーソーゲーム 〜勇敢な恋の歌〜",
@@ -455,7 +455,7 @@
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」ED",
       "proficiency": "training",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ネトゲ廃人シュプレヒコール",
@@ -546,7 +546,7 @@
       "artist": "坂本真綾",
       "note": "アニメ「カードキャプターさくら」OP",
       "proficiency": "training",
-      "singCount": 1
+      "singCount": 3
     },
     {
       "title": "フリージア",
@@ -574,7 +574,7 @@
       "artist": "レベッカ",
       "note": "ドラマ「ハーフポテトな俺たち」ED",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "みずいろの雨",
@@ -602,7 +602,7 @@
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ライオン",
@@ -805,7 +805,7 @@
       "artist": "Aimer",
       "note": "アニメ「鬼滅の刃」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "私がオバさんになっても",
@@ -854,7 +854,7 @@
       "artist": "やくしまるえつこ",
       "note": "アニメ「輪るピングドラム」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "色彩電気",
@@ -868,7 +868,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "人マニア",
@@ -980,7 +980,7 @@
       "artist": "FictionJunction",
       "note": "アニメ映画「劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉」主題歌",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "不協和音",
@@ -1057,7 +1057,7 @@
       "artist": "奥井雅美",
       "note": "アニメ「少女革命ウテナ」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "恋人がサンタクロース",
@@ -1078,7 +1078,7 @@
       "artist": "\uE899髥莏",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     }
   ]
 }
