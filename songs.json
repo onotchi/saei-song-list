@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:04:04.682\u002B09:00",
+  "updatedAt": "2026-12-07T15:06:04.747\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -42,6 +42,13 @@
       "artist": "L\u0027Arc-en-Ciel",
       "note": "アニメ「GTO」OP",
       "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
+      "title": "EgoもIdも単純に",
+      "artist": "THE BINARY",
+      "note": "",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -164,6 +171,13 @@
       "singCount": 0
     },
     {
+      "title": "THE NEVER ENDING STORY ～君に秘密を教えよう～",
+      "artist": "E-Girls",
+      "note": "",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "UNDEAD",
       "artist": "YOASOBI",
       "note": "アニメ「〈物語〉シリーズ オフ＆モンスターシーズン」主題歌",
@@ -209,6 +223,13 @@
       "title": "ＺＯＯ～愛をください～",
       "artist": "蓮井 朱夏／ECHOES",
       "note": "ドラマ「愛をください」挿入歌",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "あつまれ!パーティーピーポー",
+      "artist": "ヤバイTシャツ屋さん",
+      "note": "",
       "proficiency": "average",
       "singCount": 0
     },
@@ -626,6 +647,13 @@
       "singCount": 0
     },
     {
+      "title": "レーザービーム",
+      "artist": "Perfume",
+      "note": "「キリンチューハイ 氷結」CMソング",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "ロックオン",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」OP",
@@ -671,6 +699,13 @@
       "title": "永遠の不在証明",
       "artist": "東京事変",
       "note": "アニメ映画「名探偵コナン 緋色の弾丸」主題歌",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "仮想ディストピア",
+      "artist": "ももいろクローバーZ",
+      "note": "番組「めざましどようび」テーマ曲",
       "proficiency": "stillLearning",
       "singCount": 0
     },
@@ -731,6 +766,13 @@
       "singCount": 0
     },
     {
+      "title": "究極アンバランス！",
+      "artist": "純情のアフィリア",
+      "note": "アニメ「痛いのは嫌なので防御力に極振りしたいと思います。」OP",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "強風オールバック",
       "artist": "Yukopi",
       "note": "",
@@ -780,10 +822,24 @@
       "singCount": 0
     },
     {
+      "title": "月曜日",
+      "artist": "amazarashi",
+      "note": "漫画「月曜日の友達」主題歌",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "光と影を抱きしめたまま",
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
       "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
+      "title": "好きすぎて滅",
+      "artist": "M!LK",
+      "note": "",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -840,6 +896,13 @@
       "artist": "Hysteric Blue",
       "note": "番組「目撃!ドキュン」ED",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "少女A",
+      "artist": "椎名もた",
+      "note": "",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -955,6 +1018,13 @@
       "singCount": 0
     },
     {
+      "title": "男と女のラブゲーム",
+      "artist": "葵 司朗,日野 美歌",
+      "note": "",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "天使のウィンク",
       "artist": "松田聖子",
       "note": "「ダイハツ シャレード」CMソング",
@@ -1011,6 +1081,13 @@
       "singCount": 0
     },
     {
+      "title": "未確認少女進行形",
+      "artist": "花譜",
+      "note": "",
+      "proficiency": "average",
+      "singCount": 0
+    },
+    {
       "title": "未来のミュージアム",
       "artist": "Perfume",
       "note": "アニメ映画「映画ドラえもん のび太のひみつ道具博物館」主題歌",
@@ -1063,6 +1140,13 @@
       "title": "恋人がサンタクロース",
       "artist": "松任谷由実",
       "note": "映画「私をスキーに連れてって」挿入歌",
+      "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
+      "title": "炉心融解",
+      "artist": "iroha feat.鏡音リン",
+      "note": "",
       "proficiency": "almostCanSing",
       "singCount": 0
     },
