@@ -403,6 +403,11 @@ main {
     color: #ffffff;
 }
 
+.badge[data-proficiency="almostCanSing"] {
+    background: var(--color-green);
+    color: var(--color-text);
+}
+
 .badge[data-proficiency="average"] {
     background: var(--color-blue);
     color: var(--color-blue-text);
