@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:01:18.470\u002B09:00",
+  "updatedAt": "2026-12-07T15:04:04.682\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -545,7 +545,7 @@
       "title": "プラチナ",
       "artist": "坂本真綾",
       "note": "アニメ「カードキャプターさくら」OP",
-      "proficiency": "training",
+      "proficiency": "canSing",
       "singCount": 3
     },
     {
