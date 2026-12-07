@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T18:32:19.568\u002B09:00",
+  "updatedAt": "2026-12-07T04:03:39.322\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -20,8 +20,8 @@
       "title": "BOW AND ARROW",
       "artist": "米津玄師",
       "note": "アニメ「メダリスト」OP",
-      "proficiency": "canSing",
-      "singCount": 0
+      "proficiency": "training",
+      "singCount": 1
     },
     {
       "title": "Bunny Girl",
@@ -55,7 +55,7 @@
       "title": "HOT LIMIT",
       "artist": "T.M.Revolution",
       "note": "「三ツ矢サイダー」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -167,8 +167,8 @@
       "title": "UNDEAD",
       "artist": "YOASOBI",
       "note": "アニメ「〈物語〉シリーズ オフ＆モンスターシーズン」主題歌",
-      "proficiency": "average",
-      "singCount": 0
+      "proficiency": "training",
+      "singCount": 1
     },
     {
       "title": "White Love",
@@ -181,7 +181,7 @@
       "title": "WHITE REFLECTION",
       "artist": "TWO-MIX",
       "note": "アニメ「新機動戦記ガンダムW Endless Waltz」ED",
-      "proficiency": "canSing",
+      "proficiency": "training",
       "singCount": 0
     },
     {
@@ -216,8 +216,8 @@
       "title": "アイウエ",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」OP",
-      "proficiency": "stillLearning",
-      "singCount": 1
+      "proficiency": "training",
+      "singCount": 2
     },
     {
       "title": "アイタリナイ",
@@ -315,7 +315,7 @@
       "artist": "いよわ",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "きゅびずむ",
@@ -335,7 +335,7 @@
       "title": "ここでキスして。",
       "artist": "椎名林檎",
       "note": "番組「ダウンタウンDX」ED",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -343,13 +343,13 @@
       "artist": "ClariS",
       "note": "アニメ「魔法少女まどか☆マギカ」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "シーソーゲーム 〜勇敢な恋の歌〜",
       "artist": "Mr.Children",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -391,7 +391,7 @@
       "title": "そばかす",
       "artist": "JUDY AND MARY",
       "note": "アニメ「るろうに剣心」OP",
-      "proficiency": "average",
+      "proficiency": "canSing",
       "singCount": 0
     },
     {
@@ -454,6 +454,13 @@
       "title": "トウキョウ・シャンディ・ランデヴ",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」ED",
+      "proficiency": "training",
+      "singCount": 1
+    },
+    {
+      "title": "ネトゲ廃人シュプレヒコール",
+      "artist": "さつき が てんこもり",
+      "note": "",
       "proficiency": "canSing",
       "singCount": 0
     },
@@ -538,8 +545,8 @@
       "title": "プラチナ",
       "artist": "坂本真綾",
       "note": "アニメ「カードキャプターさくら」OP",
-      "proficiency": "average",
-      "singCount": 1
+      "proficiency": "training",
+      "singCount": 3
     },
     {
       "title": "フリージア",
@@ -567,7 +574,7 @@
       "artist": "レベッカ",
       "note": "ドラマ「ハーフポテトな俺たち」ED",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "みずいろの雨",
@@ -595,7 +602,7 @@
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ライオン",
@@ -798,7 +805,7 @@
       "artist": "Aimer",
       "note": "アニメ「鬼滅の刃」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "私がオバさんになっても",
@@ -847,7 +854,7 @@
       "artist": "やくしまるえつこ",
       "note": "アニメ「輪るピングドラム」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "色彩電気",
@@ -861,7 +868,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "人マニア",
@@ -973,7 +980,7 @@
       "artist": "FictionJunction",
       "note": "アニメ映画「劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉」主題歌",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "不協和音",
@@ -1021,7 +1028,7 @@
       "title": "夜に駆ける",
       "artist": "YOASOBI",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -1050,7 +1057,7 @@
       "artist": "奥井雅美",
       "note": "アニメ「少女革命ウテナ」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "恋人がサンタクロース",
@@ -1071,7 +1078,7 @@
       "artist": "\uE899髥莏",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     }
   ]
 }
