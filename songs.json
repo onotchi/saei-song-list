@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:03:39.322\u002B09:00",
+  "updatedAt": "2026-12-07T15:01:18.470\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
       "artist": "チエ・カジウラ",
       "note": "アニメ「マクロス7」ED",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "Big Brother",
       "artist": "核P-MODEL",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -34,14 +34,14 @@
       "title": "Diamonds",
       "artist": "プリンセスプリンセス",
       "note": "「ソニー オーディオテープ」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "Driver\u0027s High",
       "artist": "L\u0027Arc-en-Ciel",
       "note": "アニメ「GTO」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -69,7 +69,7 @@
       "title": "INDETERMINATE UNIVERSE",
       "artist": "ゆうゆ feat. ケムリクサ",
       "note": "アニメ「ケムリクサ」ED",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -104,28 +104,28 @@
       "title": "mottö",
       "artist": "JUDY AND MARY",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "MY FRIENDS",
       "artist": "Fire Bomber",
       "note": "アニメ「マクロス7」ED",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "NIPPON",
       "artist": "椎名林檎",
       "note": "番組「NHKサッカー」テーマ曲",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "only my railgun",
       "artist": "fripSide",
       "note": "アニメ「とある科学の超電磁砲」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -160,7 +160,7 @@
       "title": "SEVENTH MOON",
       "artist": "Fire Bomber",
       "note": "アニメ「マクロス7」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -188,7 +188,7 @@
       "title": "winter fall",
       "artist": "L\u0027Arc-en-Ciel",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -244,42 +244,42 @@
       "title": "アイワナムチュー",
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "アゲハ蝶",
       "artist": "ポルノグラフィティ",
       "note": "「資生堂 ティセラ」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "アジアの純真",
       "artist": "PUFFY",
       "note": "「天然育ち」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "アンインストール",
       "artist": "石川\u3000智晶",
       "note": "アニメ「ぼくらの」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "イイコと妖狐",
       "artist": "きくお",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "ウインターワンダーランド",
       "artist": "作詞：蓮健児 作曲：F.バーナード",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -377,7 +377,7 @@
       "title": "ジングルベル",
       "artist": "童謡",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -391,7 +391,7 @@
       "title": "そばかす",
       "artist": "JUDY AND MARY",
       "note": "アニメ「るろうに剣心」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -405,7 +405,7 @@
       "title": "ソワカの声",
       "artist": "きくお",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -447,7 +447,7 @@
       "title": "ときめき★メテオストライク",
       "artist": "水無瀬ミナミ(CV.田村ゆかり)",
       "note": "アニメ「銀河特急 ミルキー☆サブウェイ」挿入歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -461,14 +461,14 @@
       "title": "ネトゲ廃人シュプレヒコール",
       "artist": "さつき が てんこもり",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "はいからさんが通る",
       "artist": "南野陽子",
       "note": "映画「はいからさんが通る」主題歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -482,28 +482,28 @@
       "title": "ハッピーシンセサイザ",
       "artist": "Easy Pop feat.巡音ルカ,GUMI",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "バラライカ",
       "artist": "月島きらり",
       "note": "アニメ「きらりん☆レボリューション」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "ハルジオン",
       "artist": "YOASOBI",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "ひこうき雲",
       "artist": "荒井由実",
       "note": "アニメ映画「風立ちぬ」主題歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -531,7 +531,7 @@
       "title": "ふたりの愛ランド",
       "artist": "石川優子とチャゲ",
       "note": "「JAL沖縄キャンペーン」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -566,7 +566,7 @@
       "title": "プレゼント",
       "artist": "JITTERIN\u0027JINN",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -580,14 +580,14 @@
       "title": "みずいろの雨",
       "artist": "八神純子",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "メルト CPK! Remix",
       "artist": "ryo (supercell)",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -601,14 +601,14 @@
       "title": "ゆずれない願い",
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 1
     },
     {
       "title": "ライオン",
       "artist": "May\u0027n/中島愛",
       "note": "アニメ「マクロスF」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -636,7 +636,7 @@
       "title": "ロマンスの神様",
       "artist": "広瀬香美",
       "note": "「アルペン」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -657,14 +657,14 @@
       "title": "悪魔の子",
       "artist": "ヒグチアイ",
       "note": "アニメ「進撃の巨人 The Final Season」ED",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "一世風靡",
       "artist": "花譜×星街すいせい",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -678,21 +678,21 @@
       "title": "可愛くてごめん",
       "artist": "HoneyWorks",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "夏の日の1993",
       "artist": "class",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "夏祭り",
       "artist": "Whiteberry",
       "note": "ドラマ「ふしぎな話」主題歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -741,14 +741,14 @@
       "title": "鏡面の波",
       "artist": "YURiKA",
       "note": "アニメ「宝石の国」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "銀河系まで飛んで行け！",
       "artist": "キャンディーズ",
       "note": "アニメ「銀河特急 ミルキー☆サブウェイ」主題歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -783,7 +783,7 @@
       "title": "光と影を抱きしめたまま",
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -797,14 +797,14 @@
       "title": "魂のルフラン",
       "artist": "高橋洋子",
       "note": "アニメ映画「新世紀エヴァンゲリオン劇場版 シト新生」主題歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "残響散歌",
       "artist": "Aimer",
       "note": "アニメ「鬼滅の刃」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 1
     },
     {
@@ -818,7 +818,7 @@
       "title": "私は最強",
       "artist": "Ado",
       "note": "アニメ映画「ONE PIECE FILM RED」挿入歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -832,7 +832,7 @@
       "title": "祝福",
       "artist": "YOASOBI",
       "note": "アニメ「機動戦士ガンダム 水星の魔女」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -846,21 +846,21 @@
       "title": "少女レイ",
       "artist": "みきとP",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
       "title": "少年よ我に帰れ",
       "artist": "やくしまるえつこ",
       "note": "アニメ「輪るピングドラム」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 1
     },
     {
       "title": "色彩電気",
       "artist": "ムシぴ",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -874,7 +874,7 @@
       "title": "人マニア",
       "artist": "原口沙輔",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -895,7 +895,7 @@
       "title": "水の星へ愛をこめて",
       "artist": "森口博子",
       "note": "アニメ「機動戦士Ζガンダム」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -930,7 +930,7 @@
       "title": "赤鼻のトナカイ",
       "artist": "クリスマスソング",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -944,7 +944,7 @@
       "title": "卒業",
       "artist": "渡辺美里",
       "note": "「明治生命」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -965,7 +965,7 @@
       "title": "突撃ラブハート",
       "artist": "Fire Bomber",
       "note": "アニメ「マクロス7」挿入歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -993,7 +993,7 @@
       "title": "風のアンセム",
       "artist": "Eve feat. suis from ヨルシカ",
       "note": "アニメ「とんがり帽子のアトリエ」OP",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -1007,7 +1007,7 @@
       "title": "本能",
       "artist": "椎名林檎",
       "note": "番組「FUN」ED",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -1021,7 +1021,7 @@
       "title": "夢のまにまに",
       "artist": "椎名もた",
       "note": "",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -1049,7 +1049,7 @@
       "title": "淋しい熱帯魚",
       "artist": "Wink",
       "note": "「パナソニック ヘッドホンステレオ」CMソング",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -1063,7 +1063,7 @@
       "title": "恋人がサンタクロース",
       "artist": "松任谷由実",
       "note": "映画「私をスキーに連れてって」挿入歌",
-      "proficiency": "canSing",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
