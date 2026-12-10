@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:04:01.398\u002B09:00",
+  "updatedAt": "2026-12-11T02:45:13.631\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
       "artist": "チエ・カジウラ",
       "note": "アニメ「マクロス7」ED",
+      "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
+      "title": "1/2",
+      "artist": "川本真琴",
+      "note": "アニメ「るろうに剣心」OP",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
+      "title": "B\u0027coz I Love You",
+      "artist": "矢井田 瞳",
+      "note": "",
       "proficiency": "almostCanSing",
       "singCount": 0
     },
@@ -332,6 +346,13 @@
       "singCount": 0
     },
     {
+      "title": "ギブス",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
       "title": "くじら12号",
       "artist": "JUDY AND MARY",
       "note": "「Honda ライブDio」CMソング",
@@ -612,6 +633,13 @@
       "singCount": 1
     },
     {
+      "title": "ユニバース",
+      "artist": "坂本真綾",
+      "note": "",
+      "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
       "title": "ライオン",
       "artist": "May\u0027n/中島愛",
       "note": "アニメ「マクロスF」OP",
@@ -675,6 +703,13 @@
       "singCount": 0
     },
     {
+      "title": "闇に降る雨",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
       "title": "一世風靡",
       "artist": "花譜×星街すいせい",
       "note": "",
@@ -724,6 +759,13 @@
       "singCount": 0
     },
     {
+      "title": "歌舞伎町の女王",
+      "artist": "椎名林檎",
+      "note": "「ザ・カクテルバー」CMソング",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
       "title": "回る空うさぎ",
       "artist": "Orangestar",
       "note": "",
@@ -742,6 +784,13 @@
       "artist": "YOASOBI",
       "note": "アニメ「BEASTARS」OP",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "丸の内サディスティック",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "canSing",
       "singCount": 0
     },
     {
@@ -801,6 +850,20 @@
       "singCount": 0
     },
     {
+      "title": "群青日和",
+      "artist": "東京事変",
+      "note": "「au W21SA」CMソング",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "茎(STEM)～大名遊ビ編～",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
       "title": "月のワルツ",
       "artist": "諌山 実生",
       "note": "番組「みんなのうた」放送曲",
@@ -829,6 +892,13 @@
       "singCount": 0
     },
     {
+      "title": "幸福論",
+      "artist": "椎名林檎",
+      "note": "",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
       "title": "今すぐKiss Me",
       "artist": "LINDBERG",
       "note": "ドラマ「世界で一番君が好き!」主題歌",
@@ -839,6 +909,13 @@
       "title": "魂のルフラン",
       "artist": "高橋洋子",
       "note": "アニメ映画「新世紀エヴァンゲリオン劇場版 シト新生」主題歌",
+      "proficiency": "almostCanSing",
+      "singCount": 0
+    },
+    {
+      "title": "罪と罰",
+      "artist": "椎名林檎",
+      "note": "",
       "proficiency": "almostCanSing",
       "singCount": 0
     },
@@ -869,6 +946,13 @@
       "note": "映画「時をかける少女」主題歌",
       "proficiency": "canSing",
       "singCount": 1
+    },
+    {
+      "title": "修羅場",
+      "artist": "東京事変",
+      "note": "ドラマ「大奥」主題歌",
+      "proficiency": "stillLearning",
+      "singCount": 0
     },
     {
       "title": "祝福",
@@ -1036,6 +1120,13 @@
       "artist": "欅坂46",
       "note": "",
       "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "浮舟",
+      "artist": "GO! GO!7188",
+      "note": "",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
