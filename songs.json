@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:25:57.098\u002B09:00",
+  "updatedAt": "2026-12-12T04:50:54.454\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -69,7 +69,7 @@
       "title": "HOT LIMIT",
       "artist": "T.M.Revolution",
       "note": "「三ツ矢サイダー」CMソング",
-      "proficiency": "average",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -202,7 +202,7 @@
       "title": "WHITE REFLECTION",
       "artist": "TWO-MIX",
       "note": "アニメ「新機動戦記ガンダムW Endless Waltz」ED",
-      "proficiency": "training",
+      "proficiency": "average",
       "singCount": 0
     },
     {
@@ -307,7 +307,7 @@
       "title": "おジャ魔女カーニバル!!",
       "artist": "MAHO堂",
       "note": "アニメ「おジャ魔女どれみ」OP",
-      "proficiency": "average",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -965,7 +965,7 @@
       "title": "春～Spring～",
       "artist": "Hysteric Blue",
       "note": "番組「目撃!ドキュン」ED",
-      "proficiency": "average",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -1175,7 +1175,7 @@
       "title": "夜に駆ける",
       "artist": "YOASOBI",
       "note": "",
-      "proficiency": "average",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
