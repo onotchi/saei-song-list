@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T05:19:04.998\u002B09:00",
+  "updatedAt": "2026-12-12T04:25:57.098\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -433,7 +433,7 @@
       "title": "ソワカの声",
       "artist": "きくお",
       "note": "",
-      "proficiency": "almostCanSing",
+      "proficiency": "canSing",
       "singCount": 0
     },
     {
@@ -490,7 +490,7 @@
       "artist": "さつき が てんこもり",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "はいからさんが通る",
@@ -560,7 +560,7 @@
       "artist": "石川優子とチャゲ",
       "note": "「JAL沖縄キャンペーン」CMソング",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ファンサ",
@@ -608,8 +608,8 @@
       "title": "みずいろの雨",
       "artist": "八神純子",
       "note": "",
-      "proficiency": "almostCanSing",
-      "singCount": 0
+      "proficiency": "canSing",
+      "singCount": 1
     },
     {
       "title": "メルト CPK! Remix",
@@ -833,7 +833,7 @@
       "artist": "大黒 摩季",
       "note": "アニメ「中華一番!」OP",
       "proficiency": "stillLearning",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "君たちキウイ・パパイア・マンゴーだね",
@@ -910,7 +910,7 @@
       "artist": "高橋洋子",
       "note": "アニメ映画「新世紀エヴァンゲリオン劇場版 シト新生」主題歌",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "罪と罰",
@@ -1211,7 +1211,7 @@
       "artist": "松任谷由実",
       "note": "映画「私をスキーに連れてって」挿入歌",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "炉心融解",
@@ -1224,8 +1224,8 @@
       "title": "檄！帝国華撃団",
       "artist": "横山智佐",
       "note": "ゲーム「サクラ大戦」主題歌",
-      "proficiency": "average",
-      "singCount": 0
+      "proficiency": "almostCanSing",
+      "singCount": 1
     },
     {
       "title": "鏗鏘",
