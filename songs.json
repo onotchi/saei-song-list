@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:50:54.454\u002B09:00",
+  "updatedAt": "2026-12-12T15:16:55.322\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -63,6 +63,13 @@
       "artist": "THE BINARY",
       "note": "",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "God Knows...",
+      "artist": "涼宮ハルヒ(CV 平野綾)",
+      "note": "アニメ「涼宮ハルヒの憂鬱」挿入歌",
+      "proficiency": "almostCanSing",
       "singCount": 0
     },
     {
@@ -766,6 +773,13 @@
       "singCount": 0
     },
     {
+      "title": "花になって",
+      "artist": "緑黄色社会",
+      "note": "アニメ「薬屋のひとりごと」OP",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
       "title": "回る空うさぎ",
       "artist": "Orangestar",
       "note": "",
@@ -850,6 +864,13 @@
       "singCount": 0
     },
     {
+      "title": "君の体温",
+      "artist": "クワガタp",
+      "note": "",
+      "proficiency": "canSing",
+      "singCount": 0
+    },
+    {
       "title": "群青日和",
       "artist": "東京事変",
       "note": "「au W21SA」CMソング",
@@ -925,6 +946,13 @@
       "note": "アニメ「鬼滅の刃」OP",
       "proficiency": "almostCanSing",
       "singCount": 1
+    },
+    {
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子",
+      "note": "アニメ「新世紀エヴァンゲリオン」OP",
+      "proficiency": "canSing",
+      "singCount": 0
     },
     {
       "title": "私がオバさんになっても",
