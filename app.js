@@ -42,6 +42,7 @@ const elements = {
     loadMessage: document.getElementById("load-message"),
     rouletteForm: document.getElementById("roulette-form"),
     conditionNever: document.getElementById("condition-never"),
+    conditionSearch: document.getElementById("condition-search"),
     conditionProficiencies: Array.from(document.querySelectorAll('input[name="proficiency"]')),
     conditionMin: document.getElementById("condition-min"),
     conditionMax: document.getElementById("condition-max"),
@@ -177,12 +178,17 @@ function parseSearchTerms(text) {
     return terms;
 }
 
-function getVisibleSongs() {
-    // 言葉のどれか1つでも含む曲を出す
+// 一覧の検索に合う曲。言葉のどれか1つでも含む曲を出し、検索欄が空ならすべて。
+// ルーレットの「一覧の検索で絞り込んだ曲だけ」もこれを使い、一覧と同じ曲から選ぶ
+function findSearchMatches() {
     const terms = parseSearchTerms(elements.search.value);
-    const matched = terms.length === 0
+    return terms.length === 0
         ? state.songs
         : state.songs.filter((song) => terms.some((term) => song.searchText.includes(term)));
+}
+
+function getVisibleSongs() {
+    const matched = findSearchMatches();
     if (state.sortKey === null) {
         return matched;
     }
@@ -289,8 +295,9 @@ function readCount(input) {
 // 条件を読む。入力がおかしいときは error に理由を入れる
 function readConditions() {
     const neverOnly = elements.conditionNever.checked;
+    const searchOnly = elements.conditionSearch.checked;
     const proficiencies = elements.conditionProficiencies.filter((input) => input.checked).map((input) => input.value);
-    const conditions = { neverOnly, proficiencies, min: null, max: null, error: null };
+    const conditions = { neverOnly, searchOnly, proficiencies, min: null, max: null, error: null };
     // 「歌ったことのない曲だけ」のときは、回数の条件は使わない（欄も押せなくしている）
     if (neverOnly) {
         return conditions;
@@ -308,7 +315,8 @@ function readConditions() {
 
 // 条件どうしは「かつ」。習熟度は選んだもののどれかに合えばよく、1つも選んでいなければすべて
 function findCandidates(conditions) {
-    return state.songs.filter((song) => {
+    const songs = conditions.searchOnly ? findSearchMatches() : state.songs;
+    return songs.filter((song) => {
         if (conditions.proficiencies.length > 0 && !conditions.proficiencies.includes(song.proficiency)) {
             return false;
         }
@@ -325,6 +333,7 @@ function findCandidates(conditions) {
 function updateRouletteState() {
     const neverOnly = elements.conditionNever.checked;
     elements.conditionNever.disabled = state.isSpinning;
+    elements.conditionSearch.disabled = state.isSpinning;
     for (const input of elements.conditionProficiencies) {
         input.disabled = state.isSpinning;
     }
@@ -341,7 +350,8 @@ function updateRouletteState() {
     } else {
         const count = findCandidates(conditions).length;
         canSpin = count > 0;
-        message = canSpin ? `候補 ${count} 曲（一覧の検索とは関係なく選びます）` : "条件に合う曲がありません。";
+        const scope = conditions.searchOnly ? "一覧の検索に合う曲から選びます" : "一覧の検索とは関係なく選びます";
+        message = canSpin ? `候補 ${count} 曲（${scope}）` : "条件に合う曲がありません。";
     }
     elements.candidateCount.textContent = message;
     elements.candidateCount.classList.toggle("is-error", conditions.error !== null);
@@ -406,7 +416,11 @@ function spin() {
 
 // ---- 操作の受け口 ----
 
-elements.search.addEventListener("input", renderList);
+// ルーレットの候補の数も、検索に合わせて数え直す（「一覧の検索で絞り込んだ曲だけ」のとき変わるため）
+elements.search.addEventListener("input", () => {
+    renderList();
+    updateRouletteState();
+});
 
 // 幅に収まらず「…」で省略されたセルにだけ、マウスを乗せたときに全文を出す
 elements.songRows.addEventListener("mouseover", (event) => {
