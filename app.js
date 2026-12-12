@@ -165,26 +165,38 @@ function renderSummary() {
 
 // 検索欄の文字を、探す言葉に分ける。スペースで区切り、引用符で囲んだところはスペースを含めて1つの言葉にする。
 // スマホで自動で入る向きのある引用符（“ ”）も同じ扱いにする（全角の ＂ は normalizeForSearch で " になる）。
-// 打つたびに絞り込むので、閉じていない引用符は入力の途中とみなし、最後までを1つの言葉にする
+// 打つたびに絞り込むので、閉じていない引用符は入力の途中とみなし、最後までを1つの言葉にする。
+// 頭に - を付けた言葉（引用符で囲んだかたまりにも付けられる）は、含む曲を外す言葉にする。
+// スマホで入ることのあるマイナス記号（−）も - と同じ扱いにする（全角の － は normalizeForSearch で - になる）。
+// - は言葉の頭にあるときだけ意味を持ち、言葉の途中の - はただの文字。- だけのときは入力の途中とみなして何もしない
 function parseSearchTerms(text) {
-    const normalized = normalizeForSearch(text).replace(/[“”„]/g, "\"");
-    const terms = [];
-    for (const match of normalized.matchAll(/"([^"]*)"?|[^\s"]+/g)) {
-        const term = (match[1] ?? match[0]).trim();
-        if (term !== "") {
-            terms.push(term);
+    const normalized = normalizeForSearch(text).replace(/[“”„]/g, "\"").replace(/−/g, "-");
+    const terms = { includes: [], excludes: [] };
+    for (const match of normalized.matchAll(/(-?)(?:"([^"]*)"?|([^\s"-][^\s"]*))/g)) {
+        const term = (match[2] ?? match[3]).trim();
+        if (term === "") {
+            continue;
+        }
+        if (match[1] === "-") {
+            terms.excludes.push(term);
+        } else {
+            terms.includes.push(term);
         }
     }
     return terms;
 }
 
-// 一覧の検索に合う曲。言葉のどれか1つでも含む曲を出し、検索欄が空ならすべて。
+// 一覧の検索に合う曲。ふつうの言葉のどれか1つでも含み、外す言葉をどれも含まない曲を出す。
+// ふつうの言葉が無ければ、外す言葉だけで絞る。検索欄が空ならすべて。
 // ルーレットの「一覧の検索で絞り込んだ曲だけ」もこれを使い、一覧と同じ曲から選ぶ
 function findSearchMatches() {
-    const terms = parseSearchTerms(elements.search.value);
-    return terms.length === 0
-        ? state.songs
-        : state.songs.filter((song) => terms.some((term) => song.searchText.includes(term)));
+    const { includes, excludes } = parseSearchTerms(elements.search.value);
+    if (includes.length === 0 && excludes.length === 0) {
+        return state.songs;
+    }
+    return state.songs.filter((song) =>
+        (includes.length === 0 || includes.some((term) => song.searchText.includes(term)))
+        && !excludes.some((term) => song.searchText.includes(term)));
 }
 
 function getVisibleSongs() {
