@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:40:33.462\u002B09:00",
+  "updatedAt": "2026-12-13T00:42:18.913\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -28,14 +28,14 @@
       "artist": "核P-MODEL",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "BOW AND ARROW",
       "artist": "米津玄師",
       "note": "アニメ「メダリスト」OP",
       "proficiency": "training",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "Bunny Girl",
@@ -56,21 +56,21 @@
       "artist": "L\u0027Arc-en-Ciel",
       "note": "アニメ「GTO」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "EgoもIdも単純に",
       "artist": "THE BINARY",
       "note": "",
       "proficiency": "average",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "God Knows...",
       "artist": "涼宮ハルヒ(CV 平野綾)",
       "note": "アニメ「涼宮ハルヒの憂鬱」挿入歌",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "HOT LIMIT",
@@ -441,7 +441,7 @@
       "artist": "きくお",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ダダダダ天使",
@@ -490,7 +490,7 @@
       "artist": "MAISONdes",
       "note": "アニメ「うる星やつら」ED",
       "proficiency": "training",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "ネトゲ廃人シュプレヒコール",
@@ -532,14 +532,14 @@
       "artist": "YOASOBI",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ひこうき雲",
       "artist": "荒井由実",
       "note": "アニメ映画「風立ちぬ」主題歌",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ひゅるりらぱっぱ",
@@ -696,6 +696,13 @@
       "singCount": 1
     },
     {
+      "title": "哀・戦士",
+      "artist": "井上大輔",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 1
+    },
+    {
       "title": "茜さす帰路照らされど…",
       "artist": "椎名林檎",
       "note": "「サントリー ザ・カクテルバー」CMソング",
@@ -805,7 +812,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "奇跡の海",
@@ -903,7 +910,7 @@
       "artist": "田村直美",
       "note": "アニメ「魔法騎士レイアース」OP",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "好きすぎて滅",
@@ -1008,7 +1015,7 @@
       "artist": "みきとP",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "少年よ我に帰れ",
@@ -1057,7 +1064,7 @@
       "artist": "森口博子",
       "note": "アニメ「機動戦士Ζガンダム」OP",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "世界でいちばん熱い夏",
@@ -1256,11 +1263,11 @@
       "singCount": 1
     },
     {
-      "title": "鏗鏘",
+      "title": "鏗鏘(こうそう)",
       "artist": "\uE899髥莏",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 1
+      "singCount": 3
     }
   ]
 }
