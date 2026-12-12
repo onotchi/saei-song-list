@@ -162,9 +162,27 @@ function renderSummary() {
 
 // ---- 一覧 ----
 
+// 検索欄の文字を、探す言葉に分ける。スペースで区切り、引用符で囲んだところはスペースを含めて1つの言葉にする。
+// スマホで自動で入る向きのある引用符（“ ”）も同じ扱いにする（全角の ＂ は normalizeForSearch で " になる）。
+// 打つたびに絞り込むので、閉じていない引用符は入力の途中とみなし、最後までを1つの言葉にする
+function parseSearchTerms(text) {
+    const normalized = normalizeForSearch(text).replace(/[“”„]/g, "\"");
+    const terms = [];
+    for (const match of normalized.matchAll(/"([^"]*)"?|[^\s"]+/g)) {
+        const term = (match[1] ?? match[0]).trim();
+        if (term !== "") {
+            terms.push(term);
+        }
+    }
+    return terms;
+}
+
 function getVisibleSongs() {
-    const query = normalizeForSearch(elements.search.value.trim());
-    const matched = query === "" ? state.songs : state.songs.filter((song) => song.searchText.includes(query));
+    // 言葉のどれか1つでも含む曲を出す
+    const terms = parseSearchTerms(elements.search.value);
+    const matched = terms.length === 0
+        ? state.songs
+        : state.songs.filter((song) => terms.some((term) => song.searchText.includes(term)));
     if (state.sortKey === null) {
         return matched;
     }
