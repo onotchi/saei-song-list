@@ -423,6 +423,13 @@ main {
     color: var(--color-orange-text);
 }
 
+/* 枠は border ではなく内側の影で描き、ほかのバッジと大きさを揃える。文字は白地で読める濃さのオレンジ */
+.badge[data-proficiency="homework"] {
+    background: var(--color-surface);
+    box-shadow: inset 0 0 0 2px var(--color-orange-strong);
+    color: #a8520c;
+}
+
 .empty-message {
     margin: 16px 0 0;
     color: var(--color-text-soft);
