@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T02:44:34.994\u002B09:00",
+  "updatedAt": "2026-12-18T03:46:29.364\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -35,7 +35,7 @@
       "artist": "米津玄師",
       "note": "アニメ「メダリスト」OP",
       "proficiency": "homework",
-      "singCount": 2
+      "singCount": 3
     },
     {
       "title": "Bunny Girl",
@@ -161,7 +161,7 @@
       "artist": "米津玄師",
       "note": "アニメ「機動戦士Gundam GQuuuuuuX」OP",
       "proficiency": "canSing",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "promise",
@@ -304,6 +304,13 @@
       "singCount": 0
     },
     {
+      "title": "アンバランスなKissをして",
+      "artist": "高橋ひろ",
+      "note": "アニメ「幽☆遊☆白書」ED",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
       "title": "イイコと妖狐",
       "artist": "きくお",
       "note": "",
@@ -379,6 +386,13 @@
       "note": "アニメ「魔法少女まどか☆マギカ」OP",
       "proficiency": "canSing",
       "singCount": 1
+    },
+    {
+      "title": "さよなら byebye",
+      "artist": "馬渡松子",
+      "note": "アニメ「幽☆遊☆白書」ED",
+      "proficiency": "stillLearning",
+      "singCount": 0
     },
     {
       "title": "シーソーゲーム 〜勇敢な恋の歌〜",
@@ -581,7 +595,7 @@
       "artist": "坂本真綾",
       "note": "アニメ「カードキャプターさくら」OP",
       "proficiency": "canSing",
-      "singCount": 3
+      "singCount": 4
     },
     {
       "title": "フリージア",
@@ -610,6 +624,13 @@
       "note": "ドラマ「ハーフポテトな俺たち」ED",
       "proficiency": "canSing",
       "singCount": 1
+    },
+    {
+      "title": "ホームワークが終わらない",
+      "artist": "馬渡松子",
+      "note": "アニメ「幽☆遊☆白書」ED",
+      "proficiency": "stillLearning",
+      "singCount": 0
     },
     {
       "title": "みずいろの雨",
@@ -686,7 +707,7 @@
       "artist": "広瀬香美",
       "note": "「アルペン」CMソング",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "阿修羅ちゃん",
@@ -698,7 +719,7 @@
     {
       "title": "哀・戦士",
       "artist": "井上大輔",
-      "note": "",
+      "note": "映画「機動戦士ガンダムII」主題歌",
       "proficiency": "homework",
       "singCount": 1
     },
@@ -729,6 +750,13 @@
       "note": "",
       "proficiency": "almostCanSing",
       "singCount": 0
+    },
+    {
+      "title": "永遠という場所",
+      "artist": "杏子",
+      "note": "アニメ「コレクターユイ」OP",
+      "proficiency": "stillLearning",
+      "singCount": 1
     },
     {
       "title": "永遠の不在証明",
@@ -819,6 +847,13 @@
       "artist": "坂本真綾",
       "note": "アニメ「ロードス島戦記-英雄騎士伝-」OP",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "輝きは君の中に",
+      "artist": "鈴木結女",
+      "note": "アニメ「忍空」OP",
+      "proficiency": "stillLearning",
       "singCount": 0
     },
     {
@@ -1109,6 +1144,13 @@
       "singCount": 0
     },
     {
+      "title": "太陽がまた輝くとき",
+      "artist": "高橋ひろ",
+      "note": "アニメ「幽☆遊☆白書」ED",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
       "title": "太陽系デスコ",
       "artist": "ナユタン星人",
       "note": "",
@@ -1175,8 +1217,8 @@
       "title": "粉雪",
       "artist": "レミオロメン",
       "note": "ドラマ「1リットルの涙」挿入歌",
-      "proficiency": "stillLearning",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "本能",
@@ -1253,7 +1295,7 @@
       "artist": "iroha feat.鏡音リン",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "檄！帝国華撃団",
