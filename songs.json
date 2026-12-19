@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:49:32.285\u002B09:00",
+  "updatedAt": "2026-12-19T14:10:48.976\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -34,8 +34,8 @@
       "title": "BOW AND ARROW",
       "artist": "米津玄師",
       "note": "アニメ「メダリスト」OP",
-      "proficiency": "homework",
-      "singCount": 3
+      "proficiency": "canSing",
+      "singCount": 4
     },
     {
       "title": "Bunny Girl",
@@ -741,8 +741,8 @@
       "title": "哀・戦士",
       "artist": "井上大輔",
       "note": "映画「機動戦士ガンダムII」主題歌",
-      "proficiency": "homework",
-      "singCount": 1
+      "proficiency": "canSing",
+      "singCount": 2
     },
     {
       "title": "茜さす帰路照らされど…",
@@ -1238,8 +1238,8 @@
       "title": "粉雪",
       "artist": "レミオロメン",
       "note": "ドラマ「1リットルの涙」挿入歌",
-      "proficiency": "homework",
-      "singCount": 1
+      "proficiency": "almostCanSing",
+      "singCount": 2
     },
     {
       "title": "本能",
