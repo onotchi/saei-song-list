@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:46:29.364\u002B09:00",
+  "updatedAt": "2026-12-19T13:49:32.285\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -64,6 +64,13 @@
       "note": "",
       "proficiency": "average",
       "singCount": 1
+    },
+    {
+      "title": "Fairytale,",
+      "artist": "buzzG",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
     },
     {
       "title": "God Knows...",
@@ -528,6 +535,13 @@
       "singCount": 0
     },
     {
+      "title": "パイロキネシス",
+      "artist": "saiB",
+      "note": "",
+      "proficiency": "training",
+      "singCount": 0
+    },
+    {
       "title": "ハッピーシンセサイザ",
       "artist": "Easy Pop feat.巡音ルカ,GUMI",
       "note": "",
@@ -602,6 +616,13 @@
       "artist": "Uru",
       "note": "アニメ「機動戦士ガンダム 鉄血のオルフェンズ」ED",
       "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
+      "title": "ブルーウォーター",
+      "artist": "森川美穂",
+      "note": "アニメ「ふしぎの海のナディア」OP",
+      "proficiency": "canSing",
       "singCount": 0
     },
     {
@@ -755,7 +776,7 @@
       "title": "永遠という場所",
       "artist": "杏子",
       "note": "アニメ「コレクターユイ」OP",
-      "proficiency": "stillLearning",
+      "proficiency": "almostCanSing",
       "singCount": 1
     },
     {
