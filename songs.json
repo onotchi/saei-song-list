@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:10:48.976\u002B09:00",
+  "updatedAt": "2026-12-19T15:59:35.445\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -21,7 +21,7 @@
       "artist": "矢井田 瞳",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "Big Brother",
@@ -70,7 +70,7 @@
       "artist": "buzzG",
       "note": "",
       "proficiency": "stillLearning",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "God Knows...",
@@ -147,7 +147,7 @@
       "artist": "椎名林檎",
       "note": "番組「NHKサッカー」テーマ曲",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "only my railgun",
@@ -328,8 +328,8 @@
       "title": "おジャ魔女カーニバル!!",
       "artist": "MAHO堂",
       "note": "アニメ「おジャ魔女どれみ」OP",
-      "proficiency": "almostCanSing",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "オドループ",
@@ -371,7 +371,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "くじら12号",
@@ -518,7 +518,7 @@
       "artist": "さつき が てんこもり",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "はいからさんが通る",
@@ -539,7 +539,7 @@
       "artist": "saiB",
       "note": "",
       "proficiency": "training",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ハッピーシンセサイザ",
@@ -637,7 +637,7 @@
       "artist": "JITTERIN\u0027JINN",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "フレンズ",
@@ -665,7 +665,7 @@
       "artist": "ryo (supercell)",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "メンタルチェンソー",
@@ -763,7 +763,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "一世風靡",
@@ -805,7 +805,7 @@
       "artist": "class",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "夏祭り",
@@ -826,7 +826,7 @@
       "artist": "椎名林檎",
       "note": "「ザ・カクテルバー」CMソング",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "花になって",
@@ -1001,7 +1001,7 @@
       "artist": "椎名林檎",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "残響散歌",
@@ -1064,7 +1064,7 @@
       "artist": "椎名もた",
       "note": "",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "少女レイ",
@@ -1099,7 +1099,7 @@
       "artist": "原口沙輔",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "人生は夢だらけ",
@@ -1197,7 +1197,7 @@
       "artist": "Fire Bomber",
       "note": "アニメ「マクロス7」挿入歌",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "倍倍FIGHT!",
@@ -1316,7 +1316,7 @@
       "artist": "iroha feat.鏡音リン",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "檄！帝国華撃団",
