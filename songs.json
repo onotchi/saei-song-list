@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:59:35.445\u002B09:00",
+  "updatedAt": "2026-12-25T15:19:21.320\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -308,7 +308,7 @@
       "artist": "石川\u3000智晶",
       "note": "アニメ「ぼくらの」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "アンバランスなKissをして",
@@ -434,7 +434,7 @@
       "artist": "童謡",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "スーパーウルトラハイパーミラクルロマンチック",
@@ -903,7 +903,7 @@
       "artist": "キャンディーズ",
       "note": "アニメ「銀河特急 ミルキー☆サブウェイ」主題歌",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "空",
@@ -1015,7 +1015,7 @@
       "artist": "高橋洋子",
       "note": "アニメ「新世紀エヴァンゲリオン」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "私がオバさんになっても",
