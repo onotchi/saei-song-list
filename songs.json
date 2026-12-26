@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:11:13.195\u002B09:00",
+  "updatedAt": "2026-12-26T19:05:44.412\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -14,7 +14,7 @@
       "artist": "川本真琴",
       "note": "アニメ「るろうに剣心」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "B\u0027coz I Love You",
@@ -42,7 +42,7 @@
       "artist": "AKASAKI",
       "note": "",
       "proficiency": "average",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "Diamonds",
@@ -189,7 +189,7 @@
       "artist": "みきとP",
       "note": "",
       "proficiency": "stillLearning",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "SEVENTH MOON",
@@ -210,7 +210,7 @@
       "artist": "YOASOBI",
       "note": "アニメ「〈物語〉シリーズ オフ＆モンスターシーズン」主題歌",
       "proficiency": "training",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "White Love",
@@ -231,7 +231,7 @@
       "artist": "L\u0027Arc-en-Ciel",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "Wonderful Rush",
@@ -322,7 +322,7 @@
       "artist": "高橋ひろ",
       "note": "アニメ「幽☆遊☆白書」ED",
       "proficiency": "stillLearning",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "イイコと妖狐",
@@ -391,8 +391,8 @@
       "title": "グロウアップ",
       "artist": "Hysteric Blue",
       "note": "アニメ「学校の怪談」OP",
-      "proficiency": "training",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "ここでキスして。",
@@ -469,7 +469,7 @@
       "artist": "JUDY AND MARY",
       "note": "アニメ「るろうに剣心」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "それは僕たちの奇跡",
@@ -707,14 +707,14 @@
       "artist": "坂本真綾",
       "note": "",
       "proficiency": "almostCanSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ライオン",
       "artist": "May\u0027n/中島愛",
       "note": "アニメ「マクロスF」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "ライラック",
@@ -798,7 +798,7 @@
       "artist": "杏子",
       "note": "アニメ「コレクターユイ」OP",
       "proficiency": "almostCanSing",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "永遠の不在証明",
@@ -853,8 +853,8 @@
       "title": "花になって",
       "artist": "緑黄色社会",
       "note": "アニメ「薬屋のひとりごと」OP",
-      "proficiency": "stillLearning",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "回る空うさぎ",
@@ -917,7 +917,7 @@
       "artist": "Yukopi",
       "note": "",
       "proficiency": "average",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "鏡面の波",
@@ -1078,14 +1078,14 @@
       "artist": "YOASOBI",
       "note": "アニメ「機動戦士ガンダム 水星の魔女」OP",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "春～Spring～",
       "artist": "Hysteric Blue",
       "note": "番組「目撃!ドキュン」ED",
-      "proficiency": "almostCanSing",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "少女A",
@@ -1197,7 +1197,7 @@
       "artist": "高橋ひろ",
       "note": "アニメ「幽☆遊☆白書」ED",
       "proficiency": "stillLearning",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "太陽系デスコ",
@@ -1231,22 +1231,22 @@
       "title": "倍倍FIGHT!",
       "artist": "CANDY TUNE",
       "note": "",
-      "proficiency": "stillLearning",
-      "singCount": 0
+      "proficiency": "average",
+      "singCount": 1
     },
     {
       "title": "彼方",
       "artist": "FictionJunction",
       "note": "アニメ映画「劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉」主題歌",
       "proficiency": "canSing",
-      "singCount": 1
+      "singCount": 2
     },
     {
       "title": "不可解",
       "artist": "花譜",
       "note": "",
       "proficiency": "training",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "不協和音",
@@ -1308,8 +1308,8 @@
       "title": "夜に駆ける",
       "artist": "YOASOBI",
       "note": "",
-      "proficiency": "almostCanSing",
-      "singCount": 0
+      "proficiency": "homework",
+      "singCount": 1
     },
     {
       "title": "裸足の季節",
@@ -1330,7 +1330,7 @@
       "artist": "Wink",
       "note": "「パナソニック ヘッドホンステレオ」CMソング",
       "proficiency": "canSing",
-      "singCount": 0
+      "singCount": 1
     },
     {
       "title": "輪舞-revolution-",
