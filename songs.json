@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T15:42:28.643\u002B09:00",
+  "updatedAt": "2026-12-26T16:04:41.235\u002B09:00",
   "songs": [
     {
       "title": "…だけどベイビー！！",
@@ -182,6 +182,13 @@
       "artist": "ZONE",
       "note": "ドラマ「キッズ・ウォー3」主題歌",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "SECRET\u3000DVD",
+      "artist": "みきとP",
+      "note": "",
+      "proficiency": "stillLearning",
       "singCount": 0
     },
     {
@@ -381,6 +388,13 @@
       "singCount": 0
     },
     {
+      "title": "グロウアップ",
+      "artist": "Hysteric Blue",
+      "note": "アニメ「学校の怪談」OP",
+      "proficiency": "training",
+      "singCount": 0
+    },
+    {
       "title": "ここでキスして。",
       "artist": "椎名林檎",
       "note": "番組「ダウンタウンDX」ED",
@@ -420,6 +434,13 @@
       "artist": "ヒトリエ",
       "note": "",
       "proficiency": "average",
+      "singCount": 0
+    },
+    {
+      "title": "シャングリラ",
+      "artist": "幸祜",
+      "note": "",
+      "proficiency": "stillLearning",
       "singCount": 0
     },
     {
@@ -878,6 +899,13 @@
       "singCount": 0
     },
     {
+      "title": "逆絶",
+      "artist": "V.W.P(Harusaruhi×KOKO)",
+      "note": "",
+      "proficiency": "stillLearning",
+      "singCount": 0
+    },
+    {
       "title": "究極アンバランス！",
       "artist": "純情のアフィリア",
       "note": "アニメ「痛いのは嫌なので防御力に極振りしたいと思います。」OP",
@@ -1212,6 +1240,13 @@
       "note": "アニメ映画「劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉」主題歌",
       "proficiency": "canSing",
       "singCount": 1
+    },
+    {
+      "title": "不可解",
+      "artist": "花譜",
+      "note": "",
+      "proficiency": "training",
+      "singCount": 0
     },
     {
       "title": "不協和音",
